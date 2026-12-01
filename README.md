@@ -1,9 +1,9 @@
 # 🎗️🤖 Oncology × AI Research Funding Tracker
 
 [![Monthly update](https://github.com/hash123shaikh/oncology-ai-funding/actions/workflows/monthly-update.yml/badge.svg)](https://github.com/hash123shaikh/oncology-ai-funding/actions/workflows/monthly-update.yml)
-![Last updated](https://img.shields.io/badge/last%20updated-2026--11--24-blue)
+![Last updated](https://img.shields.io/badge/last%20updated-2026--12--01-blue)
 ![Agencies](https://img.shields.io/badge/agencies-51-green)
-![Live calls](https://img.shields.io/badge/live%20calls-127-orange)
+![Live calls](https://img.shields.io/badge/live%20calls-148-orange)
 
 A curated, **automatically updated** list of funding agencies and open calls for
 **AI / data-science research in oncology** (radiomics, imaging AI, digital pathology,
@@ -11,7 +11,7 @@ clinical AI, cancer informatics), with a focus on opportunities open to
 researchers in **India** and internationally.
 
 > 🔄 Refreshed on the **1st of every month** by a GitHub Action
-> ([`scripts/update.py`](scripts/update.py)). Last run: **2026-11-24 09:26 UTC**.
+> ([`scripts/update.py`](scripts/update.py)). Last run: **2026-12-01 20:00 UTC**.
 > Inspired by the [TMC CRS Research Funding Portal](https://tmc.gov.in/crs_web/CRS-Funding).
 
 **Legend:** 🎯 oncology + AI · 🎗️ oncology · 🤖 AI in health · ⏰ deadline within 30 days ·
@@ -27,21 +27,40 @@ researchers in **India** and internationally.
 
 ## 🆕 New this month
 
-11 opportunities appeared since the last update (full list in [`digests/2026-11.md`](digests/2026-11.md)).
+30 opportunities appeared since the last update (full list in [`digests/2026-12.md`](digests/2026-12.md)).
 
 | Match | Opportunity | Source | Agency / ID | Deadline |
 |:-:|---|---|---|---|
-| 🎗️ | [open AACR John and Elizabeth Leonard Basic Cancer Research Fellowship](https://www.aacr.org/grants/aacr-john-and-elizabeth-leonard-basic-cancer-research-fellowship/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-| 🎗️ | [open AACR-Kids Beating Cancer Margaret Guedes Monosomy 7 Legacy Cancer Research Grant](https://www.aacr.org/grants/aacr-kids-beating-cancer-margaret-guedes-monosomy-7-legacy-cancer-research-grant/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-| 🎗️ | [open AACR-Male Breast Cancer Global Alliance-Daryl and Christine Soneral Innovation and Discovery Grant for Male Breast Cancer Research](https://www.aacr.org/grants/aacr-male-breast-global-alliance-innovation-and-discovery-grant-for-male-breast-cancer-research/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-|  | [CDMRP Announces $1.27 Billion, 34 Research Programs for Fiscal Year 2026](https://cdmrp.health.mil/pubs/press/2026/FY26_Appropriations) | Congressionally Directed Medical Research Programs (CDMRP, DoD) | Congressionally Directed Medical Research Programs (CDMRP, DoD) | — |
-|  | [Research Funding](https://www.aacr.org/professionals/research-funding/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-|  | [Upcoming Funding Opportunities](https://www.aacr.org/professionals/research-funding/funding-opportunities-under-development/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-|  | [Information for Current Grantees](https://www.aacr.org/professionals/research-funding/information-for-current-grantees/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-|  | [Research Training and Fellowships](https://www.aacr.org/professionals/research-funding/funded-research/research-training-and-fellowships/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-|  | [Independent Research Grants](https://www.aacr.org/professionals/research-funding/funded-research/independent-research-grants/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-|  | [Funding Partnerships](https://www.aacr.org/professionals/research-funding/partnering-with-the-aacr/funding-partnerships/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
-|  | [Research Funding Impact](https://www.aacr.org/professionals/research-funding/grantees/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
+| 🎗️ | [Indian Council of Medical Research (ICMR) - First in the World Challenge 2026 (Deadline - 30-Nov-2026)](https://www.icmr.gov.in/icmrobject/uploads/Call/1790846907_call_fiw_2026.pdf) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2026-12-01 ⏰ |
+| 🎗️ | [Cancer Research Institute (CRI) - Clinical Innovator Award (Protocol Concept Deadline - 01-Dec-2026)](https://www.cancerresearch.org/clinical-innovator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2026-12-01 ⏰ |
+| 🎗️ | [European Molecular Biology Organization (EMBO) - Scientific Exchange Grants (Rolling Applications)](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/benefits/) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2026-12-01 ⏰ |
+| 🎗️ | [Blood Cancer United - Specialized Center of Research (SCOR) Grant (Deadline - 08-Dec-2026)](https://bloodcancerunited.org/research/grants/specialized-center-research-program-scor) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2026-12-08 ⏰ |
+| 🎗️ | [The Mark Foundation for Cancer Research - TBXT and Beyond ASPIRE Awards (Deadline - 10-December-2026)](https://themarkfoundation.org/tbxt-and-beyond-aspire-awards-request-for-proposals/) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2026-12-10 ⏰ |
+| 🎗️ | [Indian Council of Medical Research (ICMR) - ANVESHAN Extramural Grants 2027 (Small Grants) (Deadline - 20-January-2027)](https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2027-01-20 |
+| 🎗️ | [Indian Council of Medical Research (ICMR) - NISCHAYAK ANVESHAN Intermediate Extramural Grants 2027 (Deadline - 20-January-2027)](https://www.icmr.gov.in/icmrobject/uploads/Call/1767267845_calladvtintermediatenischayakanveshangrants202601jan2026.pdf) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2027-01-20 |
+| 🎗️ | [Long-term International Fellowship (LIFe) 2027 (Deadline - 28-January-2027)](https://www.asco.org/career-development/grants-awards/funding-opportunities/long-term-international-fellowship) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | Tata Memorial Centre – CRS Research Funding Portal (aggregator) | 2027-01-28 |
+| 🎗️ | [Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-04) | EU Funding & Tenders | European Commission · EU4H-2027-SANTE-01-PJ-04 | 2027-02-24 |
+| 🎗️ | [Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-03) | EU Funding & Tenders | European Commission · EU4H-2027-SANTE-01-PJ-03 | 2027-02-24 |
+| 🤖 | [Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-08) | EU Funding & Tenders | European Commission · EU4H-2027-SANTE-01-PJ-08 | 2027-02-24 |
+| 🤖 | [Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-09) | EU Funding & Tenders | European Commission · EU4H-2027-SANTE-01-PJ-09 | 2027-02-24 |
+| 🤖 | [Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-10) | EU Funding & Tenders | European Commission · EU4H-2027-SANTE-01-PJ-10 | 2027-02-24 |
+|  | [Invitation of EoI for "Integrated Assessment of Occupational Pesticide Exposure and Preventive Intervention Strategies Among Agricultural Workers" Last Date (extended): December 15, 2026](https://www.icmr.gov.in/post/invitation-of-eoi-for-integrated-assessment-of-occupational-pesticide-exposure-and-preventive-intervention-strategies-among-agricultural-workers-last-date-extended-december-15-2026) | Indian Council of Medical Research (ICMR) | Indian Council of Medical Research (ICMR) | 2026-12-15 ⏰ |
+|  | [Invitation for Expression of Interest (EoI) For Development and Manufacturing of Vorinostat Formulation for Duchenne Muscular Dystrophy (DMD) EoI No. INTENT/Vorinostat_DMD/01/2026 Last Date: December 24, 2026](https://www.icmr.gov.in/post/invitation-for-expression-of-interest-eoi-for-development-and-manufacturing-of-vorinostat-formulation-for-duchenne-muscular-dystrophy-dmd-eoi-no-intent-vorinostat-dmd-01-2026-last-date-december-24-2026) | Indian Council of Medical Research (ICMR) | Indian Council of Medical Research (ICMR) | 2026-12-24 ⏰ |
+|  | [BIRAC ANNOUNCES NATIONAL CALL FOR PROPOSAL UNDER BIONEST SCHEME LAST DATE – 31st December, 2026...](https://birac.nic.in/cfp_view.php?id=121&scheme_type=9) | Biotechnology Industry Research Assistance Council (BIRAC) | Biotechnology Industry Research Assistance Council (BIRAC) | 2026-12-31 ⏰ |
+|  | [UKRI R&D Missions Accelerator Programme: Local Opportunity Lab for NEET Young People](https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/) | UK Research & Innovation (UKRI / MRC) | UK Research & Innovation (UKRI / MRC) | — |
+|  | [Astronomy solar and planetary small awards 2027](https://www.ukri.org/opportunity/astronomy-solar-and-planetary-small-awards-2027/) | UK Research & Innovation (UKRI / MRC) | UK Research & Innovation (UKRI / MRC) | — |
+|  | [Astronomy observation and theory small awards 2027](https://www.ukri.org/opportunity/astronomy-observation-and-theory-small-awards-2027/) | UK Research & Innovation (UKRI / MRC) | UK Research & Innovation (UKRI / MRC) | — |
+|  | [Latest update: The future of Project Grant and clinical trials funding](https://cihr-irsc.gc.ca/e/54894.html) | Canadian Institutes of Health Research (CIHR) | Canadian Institutes of Health Research (CIHR) | — |
+|  | [Government of Canada supports the next generation of researchers tackling health system challenges](https://canada.ca/en/institutes-health-research/news/2026/10/government-of-canada-supports-the-next-generation-of-researchers-tackling-health-system-challenges.html) | Canadian Institutes of Health Research (CIHR) | Canadian Institutes of Health Research (CIHR) | — |
+|  | [open AACR-AstraZeneca Stimulating Therapeutic Advances through Research Training (START) Grants](https://www.aacr.org/grants/aacr-astrazeneca-stimulating-therapeutic-advances-through-research-training-start-grants/) | American Association for Cancer Research (AACR) | American Association for Cancer Research (AACR) | — |
+|  | [Wellcome Discovery Awards](https://wellcome.org/research-funding/schemes/wellcome-discovery-awards) | Wellcome | Wellcome | — |
+|  | [Mental Health Award: Transforming early intervention for anxiety, depression and psychosis in young people](https://wellcome.org/research-funding/schemes/mental-health-award-transforming-early-intervention) | Wellcome | Wellcome | — |
+|  | [Climate Impacts Awards: Unlocking urgent climate action by making the health effects of climate change visible](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2) | Wellcome | Wellcome | — |
+|  | [Wellcome Accelerator Awards](https://wellcome.org/research-funding/schemes/wellcome-accelerator-awards) | Wellcome | Wellcome | — |
+|  | [PhD Fellowships for Health Professionals](https://wellcome.org/research-funding/schemes/phd-fellowships-health-professionals) | Wellcome | Wellcome | — |
+|  | [Springboard Awards](https://wellcome.org/research-funding/schemes/springboard-awards) | Wellcome | Wellcome | — |
+|  | [Leading a research programme](https://wellcome.org/research-funding/guidance/prepare-to-apply/established-researcher) | Wellcome | Wellcome | — |
+|  | [Starter Grants for Clinical Lecturers](https://wellcome.org/research-funding/schemes/starter-grants-clinical-lecturers) | Wellcome | Wellcome | — |
 
 ## 🇺🇸 Live US federal calls (Grants.gov)
 
@@ -118,10 +137,12 @@ Open or forecasted NIH / NCI / NSF / DoD opportunities whose titles mention canc
 
 Open or forthcoming topics on the EU Funding & Tenders portal. Indian institutions can join Horizon Europe consortia (often self-funded; check each topic).
 
-<details open><summary><b>9 topics</b></summary>
+<details open><summary><b>13 topics</b></summary>
 
 | Match | Opportunity | Agency / ID | Deadline |
 |:-:|---|---|---|
+| 🎗️ | [Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-04) | European Commission · EU4H-2027-SANTE-01-PJ-04 | 2027-02-24 |
+| 🎗️ | [Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-03) | European Commission · EU4H-2027-SANTE-01-PJ-03 | 2027-02-24 |
 | 🎗️ | [Pre-commercial procurement of affordable solutions for healthcare systems in the areas of cancer technologies, cancer medical devices, or cancer medicines](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-05) | European Commission · HORIZON-MISS-2027-02-CANCER-05 | 2027-09-16 |
 | 🎗️ | [Support a Young Cancer Survivor Quality of Life (QoL) research programme by cancer charities and funding agencies](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-06) | European Commission · HORIZON-MISS-2027-02-CANCER-06 | 2027-09-16 |
 | 🎗️ | [Clinical research by Comprehensive Cancer Infrastructures for the benefit of patients with common cancers](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-02) | European Commission · HORIZON-MISS-2027-02-CANCER-02 | 2027-09-16 |
@@ -129,7 +150,9 @@ Open or forthcoming topics on the EU Funding & Tenders portal. Indian institutio
 | 🎗️ | [Phase 1 including first-in-human clinical trials to test biomarker-guided medicines or multi-modal treatment interventions for patients with rare or very rare cancers or cancer subtypes](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-03) | European Commission · HORIZON-MISS-2027-02-CANCER-03 | 2027-09-16 |
 | 🎗️ | [Improving equitable health outcomes and added value for and with cancer patients through health-economics research, health systems research and outcomes research](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-02-CANCER-04) | European Commission · HORIZON-MISS-2027-02-CANCER-04 | 2027-09-16 |
 | 🎗️ | [Living labs to monitor and mitigate carcinogenic substances in and originating from soils: Evaluating their effects on human cancer risks](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-06-SOIL-CANCER) | European Commission · HORIZON-MISS-2027-06-SOIL-CANCER | 2027-09-21 |
-| 🤖 | [Development of predictive biomarkers of disease progression and treatment response by using AI methodologies for chronic non-communicable diseases](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-TOOL-01-two-stage) | European Commission · HORIZON-HLTH-2027-02-TOOL-01-two-stage | 2027-02-17 |
+| 🤖 | [Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-08) | European Commission · EU4H-2027-SANTE-01-PJ-08 | 2027-02-24 |
+| 🤖 | [Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-09) | European Commission · EU4H-2027-SANTE-01-PJ-09 | 2027-02-24 |
+| 🤖 | [Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-10) | European Commission · EU4H-2027-SANTE-01-PJ-10 | 2027-02-24 |
 | 🤖 | [Towards the next generation of frontier Artificial Intelligence models for healthcare](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-03-TOOL-08) | European Commission · HORIZON-HLTH-2027-03-TOOL-08 | 2027-09-16 |
 
 </details>
@@ -143,17 +166,30 @@ Links that look like calls, grants or fellowships, scraped from each agency's fu
 <details><summary><b>Indian Council of Medical Research (ICMR)</b> (7)</summary>
 
 - [Proposal Submission Portal](https://www.icmr.gov.in/proposal-submission-portal)
+- [Invitation of EoI for "Integrated Assessment of Occupational Pesticide Exposure and Preventive Intervention Strategies Among Agricultural Workers" Last Date (extended): December 15, 2026](https://www.icmr.gov.in/post/invitation-of-eoi-for-integrated-assessment-of-occupational-pesticide-exposure-and-preventive-intervention-strategies-among-agricultural-workers-last-date-extended-december-15-2026) · _deadline 2026-12-15 ⏰_
+- [Invitation for Expression of Interest (EoI) For Development and Manufacturing of Vorinostat Formulation for Duchenne Muscular Dystrophy (DMD) EoI No. INTENT/Vorinostat_DMD/01/2026 Last Date: December 24, 2026](https://www.icmr.gov.in/post/invitation-for-expression-of-interest-eoi-for-development-and-manufacturing-of-vorinostat-formulation-for-duchenne-muscular-dystrophy-dmd-eoi-no-intent-vorinostat-dmd-01-2026-last-date-december-24-2026) · _deadline 2026-12-24 ⏰_
 - [Call for Investigator-Initiated Research Proposals for “ICMR Small Extramural Grants” (“ICMR ANVESHAN Extramural Grants”) - 2027 (Last Date: January 20, 2027, 5:00 pm IST)](https://www.icmr.gov.in/post/call-for-investigator-initiated-research-proposals-for-icmr-small-extramural-grants-icmr-anveshan-extramural-grants-2027-last-date-january-20-2027-5-00-pm-ist) · _deadline 2027-01-20_
 - [Call for Investigator-Initiated Research Proposals for “ICMR Follow-on Small Extramural Grants” (“ICMR Follow-on ANVESHAN Extramural Grants”) - 2027 (Last Date: January 20, 2027, 5:00 pm IST)](https://www.icmr.gov.in/post/call-for-investigator-initiated-research-proposals-for-icmr-follow-on-small-extramural-grants-icmr-follow-on-anveshan-extramural-grants-2027-last-date-january-20-2027-5-00-pm-ist) · _deadline 2027-01-20_
 - [Call for Investigator-Initiated Research Proposals for “ICMR Intermediate Extramural Grants” (“ICMR NISCHAYAK ANVESHAN Extramural Grants”) 2027 (Last Date: January 20, 2027, 5:00 pm IST)](https://www.icmr.gov.in/post/call-for-investigator-initiated-research-proposals-for-icmr-intermediate-extramural-grants-icmr-nischayak-anveshan-extramural-grants-2027-last-date-january-20-2027-5-00-pm-ist) · _deadline 2027-01-20_
 - [Call for Investigator-Initiated Research Proposals for “ICMR Follow-on Intermediate Extramural Grants” (“ICMR Follow-on NISCHAYAK ANVESHAN Extramural Grants”) - 2027 (Last Date: January 20, 2027, 5:00 pm IST)](https://www.icmr.gov.in/post/call-for-investigator-initiated-research-proposals-for-icmr-follow-on-intermediate-extramural-grants-icmr-follow-on-nischayak-anveshan-extramural-grants-2027-last-date-january-20-2027-5-00-pm-ist) · _deadline 2027-01-20_
-- [Invitation for Expression of Interest (EoI) for Information on Ready-to-Use Multiplex Assays for Detection of Priority Enteric and Respiratory Pathogens in Wastewater Last Date: November 25, 2026](https://www.icmr.gov.in/post/invitation-for-expression-of-interest-eoi-for-information-on-ready-to-use-multiplex-assays-for-detection-of-priority-enteric-and-respiratory-pathogens-in-wastewater-last-date-november-25-2026) · _deadline 2026-11-25 ⏰_
-- [Call for Investigator-Initiated Research Proposals for First in World Challenge Grants (2026) Last Date: November 30, 2026, 17:30 hrs](https://www.icmr.gov.in/post/call-for-investigator-initiated-research-proposals-for-first-in-world-challenge-grants-2026-last-date-november-30-2026-17-30-hrs) · _deadline 2026-11-30 ⏰_
 
 </details>
-<details><summary><b>Biotechnology Industry Research Assistance Council (BIRAC)</b> (1)</summary>
+<details><summary><b>Biotechnology Industry Research Assistance Council (BIRAC)</b> (2)</summary>
 
 - [Grand Challenges India (GCI)](https://birac.nic.in/grandchallengesindia)
+- [BIRAC ANNOUNCES NATIONAL CALL FOR PROPOSAL UNDER BIONEST SCHEME LAST DATE – 31st December, 2026...](https://birac.nic.in/cfp_view.php?id=121&scheme_type=9) · _deadline 2026-12-31 ⏰_
+
+</details>
+<details><summary><b>Tata Memorial Centre – CRS Research Funding Portal (aggregator)</b> (8)</summary>
+
+- 🎗️ [Indian Council of Medical Research (ICMR) - First in the World Challenge 2026 (Deadline - 30-Nov-2026)](https://www.icmr.gov.in/icmrobject/uploads/Call/1790846907_call_fiw_2026.pdf) · _deadline 2026-12-01 ⏰_
+- 🎗️ [Cancer Research Institute (CRI) - Clinical Innovator Award (Protocol Concept Deadline - 01-Dec-2026)](https://www.cancerresearch.org/clinical-innovator) · _deadline 2026-12-01 ⏰_
+- 🎗️ [Blood Cancer United - Specialized Center of Research (SCOR) Grant (Deadline - 08-Dec-2026)](https://bloodcancerunited.org/research/grants/specialized-center-research-program-scor) · _deadline 2026-12-08 ⏰_
+- 🎗️ [The Mark Foundation for Cancer Research - TBXT and Beyond ASPIRE Awards (Deadline - 10-December-2026)](https://themarkfoundation.org/tbxt-and-beyond-aspire-awards-request-for-proposals/) · _deadline 2026-12-10 ⏰_
+- 🎗️ [Indian Council of Medical Research (ICMR) - ANVESHAN Extramural Grants 2027 (Small Grants) (Deadline - 20-January-2027)](https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf) · _deadline 2027-01-20_
+- 🎗️ [Indian Council of Medical Research (ICMR) - NISCHAYAK ANVESHAN Intermediate Extramural Grants 2027 (Deadline - 20-January-2027)](https://www.icmr.gov.in/icmrobject/uploads/Call/1767267845_calladvtintermediatenischayakanveshangrants202601jan2026.pdf) · _deadline 2027-01-20_
+- 🎗️ [Long-term International Fellowship (LIFe) 2027 (Deadline - 28-January-2027)](https://www.asco.org/career-development/grants-awards/funding-opportunities/long-term-international-fellowship) · _deadline 2027-01-28_
+- 🎗️ [European Molecular Biology Organization (EMBO) - Scientific Exchange Grants (Rolling Applications)](https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants/benefits/) · _deadline 2026-12-01 ⏰_
 
 </details>
 
@@ -188,22 +224,23 @@ Links that look like calls, grants or fellowships, scraped from each agency's fu
 </details>
 <details><summary><b>UK Research & Innovation (UKRI / MRC)</b> (3)</summary>
 
-- [Sector transition: UKRI policy fellowships 2027](https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/)
-- [UKRI Translation: MRC Impact Acceleration Awards](https://www.ukri.org/opportunity/ukri-translation-mrc-impact-acceleration-awards/)
-- [ESRC postdoctoral fellowships](https://www.ukri.org/opportunity/esrc-postdoctoral-fellowships/)
+- [UKRI R&D Missions Accelerator Programme: Local Opportunity Lab for NEET Young People](https://www.ukri.org/opportunity/ukri-rd-missions-accelerator-programme-local-opportunity-lab-for-neet-young-people/)
+- [Astronomy solar and planetary small awards 2027](https://www.ukri.org/opportunity/astronomy-solar-and-planetary-small-awards-2027/)
+- [Astronomy observation and theory small awards 2027](https://www.ukri.org/opportunity/astronomy-observation-and-theory-small-awards-2027/)
 
 </details>
-<details><summary><b>Canadian Institutes of Health Research (CIHR)</b> (4)</summary>
+<details><summary><b>Canadian Institutes of Health Research (CIHR)</b> (6)</summary>
 
+- [Latest update: The future of Project Grant and clinical trials funding](https://cihr-irsc.gc.ca/e/54894.html)
 - [Project Grant: Building a sustainable future for curiosity-driven research](https://cihr-irsc.gc.ca/e/54821.html)
+- [Government of Canada supports the next generation of researchers tackling health system challenges](https://canada.ca/en/institutes-health-research/news/2026/10/government-of-canada-supports-the-next-generation-of-researchers-tackling-health-system-challenges.html)
 - [Funding opportunities (ResearchNet)](https://cihr-irsc.gc.ca/e/35273.html)
 - [Apply for funding](https://cihr-irsc.gc.ca/e/795.html)
 - [Funding programs](https://cihr-irsc.gc.ca/e/37788.html)
 
 </details>
-<details><summary><b>International Agency for Research on Cancer (IARC / WHO)</b> (3)</summary>
+<details><summary><b>International Agency for Research on Cancer (IARC / WHO)</b> (2)</summary>
 
-- 🎗️ [IARC Summer School 2027: Call for applications is now open The International Agency for Research on Cancer (IARC) is pleased to announce that it is now acce... 23.11.2026 Read more](https://www.iarc.who.int/news-events/iarc-summer-school-2027-call-for-applications-is-now-open/)
 - [Visiting Scientist and Postdoctoral Opportunities](https://www.iarc.who.int/visiting-scientist-and-postdoctoral-opportunities/)
 - [Postdoctoral Fellowships](https://training.iarc.who.int/iarc-postdoctoral-fellowships/)
 
@@ -221,7 +258,7 @@ Links that look like calls, grants or fellowships, scraped from each agency's fu
 
 ### 🎗️ Cancer foundations & professional societies
 
-<details><summary><b>American Association for Cancer Research (AACR)</b> (10)</summary>
+<details><summary><b>American Association for Cancer Research (AACR)</b> (11)</summary>
 
 - 🎗️ [open AACR John and Elizabeth Leonard Basic Cancer Research Fellowship](https://www.aacr.org/grants/aacr-john-and-elizabeth-leonard-basic-cancer-research-fellowship/)
 - 🎗️ [open AACR-Kids Beating Cancer Margaret Guedes Monosomy 7 Legacy Cancer Research Grant](https://www.aacr.org/grants/aacr-kids-beating-cancer-margaret-guedes-monosomy-7-legacy-cancer-research-grant/)
@@ -233,6 +270,7 @@ Links that look like calls, grants or fellowships, scraped from each agency's fu
 - [Independent Research Grants](https://www.aacr.org/professionals/research-funding/funded-research/independent-research-grants/)
 - [Funding Partnerships](https://www.aacr.org/professionals/research-funding/partnering-with-the-aacr/funding-partnerships/)
 - [Research Funding Impact](https://www.aacr.org/professionals/research-funding/grantees/)
+- [open AACR-AstraZeneca Stimulating Therapeutic Advances through Research Training (START) Grants](https://www.aacr.org/grants/aacr-astrazeneca-stimulating-therapeutic-advances-through-research-training-start-grants/)
 
 </details>
 <details><summary><b>RSNA Research & Education Foundation</b> (4)</summary>
@@ -243,15 +281,21 @@ Links that look like calls, grants or fellowships, scraped from each agency's fu
 - [Grant writing workshops](https://www.rsna.org/research/funding-opportunities/grant-writing-resources)
 
 </details>
+<details><summary><b>Wellcome</b> (8)</summary>
+
+- [Wellcome Discovery Awards](https://wellcome.org/research-funding/schemes/wellcome-discovery-awards)
+- [Mental Health Award: Transforming early intervention for anxiety, depression and psychosis in young people](https://wellcome.org/research-funding/schemes/mental-health-award-transforming-early-intervention)
+- [Climate Impacts Awards: Unlocking urgent climate action by making the health effects of climate change visible](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
+- [Wellcome Accelerator Awards](https://wellcome.org/research-funding/schemes/wellcome-accelerator-awards)
+- [PhD Fellowships for Health Professionals](https://wellcome.org/research-funding/schemes/phd-fellowships-health-professionals)
+- [Springboard Awards](https://wellcome.org/research-funding/schemes/springboard-awards)
+- [Leading a research programme](https://wellcome.org/research-funding/guidance/prepare-to-apply/established-researcher)
+- [Starter Grants for Clinical Lecturers](https://wellcome.org/research-funding/schemes/starter-grants-clinical-lecturers)
+
+</details>
 <details><summary><b>Gates Foundation – Grand Challenges</b> (1)</summary>
 
 - [Grant Opportunities](https://gcgh.grandchallenges.org/grant-opportunities)
-
-</details>
-<details><summary><b>V Foundation for Cancer Research</b> (2)</summary>
-
-- [Award Programs](https://www.v.org/research/award-programs/)
-- [Grant Process](https://www.v.org/research/grant-process/)
 
 </details>
 
@@ -275,10 +319,10 @@ Links that look like calls, grants or fellowships, scraped from each agency's fu
 | ✅ | [Anusandhan National Research Foundation (ANRF, ex-SERB)](https://www.anrf.gov.in/) | CRG, ECRG, PM ECRG, MATRICS, AI for Science missions | India |
 | 🔒 | [ANRF Online (proposal portal)](https://anrfonline.in/) | Live ANRF calls & deadlines | India |
 | ✅ | [Department of Science & Technology (DST)](https://dst.gov.in/call-for-proposals) ([home](https://dst.gov.in/)) | Calls for proposals, ICPS / cyber-physical systems, women scientists | India |
-| 🔒 | [Ministry of Electronics & IT (MeitY) / IndiaAI Mission](https://indiaai.gov.in/) ([home](https://www.meity.gov.in/)) | Subsidised GPU compute, IndiaAI CoEs, healthcare AI applications | India |
+| ✅ | [Ministry of Electronics & IT (MeitY) / IndiaAI Mission](https://indiaai.gov.in/) ([home](https://www.meity.gov.in/)) | Subsidised GPU compute, IndiaAI CoEs, healthcare AI applications | India |
 | ⚠️ | [Board of Research in Nuclear Sciences (BRNS / DAE)](https://www.brns.res.in/) | Radiation oncology, nuclear medicine, radiation biology | India |
 | ✅ | [Council of Scientific & Industrial Research (CSIR)](https://www.csirhrdg.res.in/) ([home](https://www.csir.res.in/)) | Extramural research, fellowships | India |
-| 🔒 | [Tata Memorial Centre – CRS Research Funding Portal (aggregator)](https://tmc.gov.in/crs_web/CRS-Funding) | Curated national & international oncology calls with deadlines | India |
+| ✅ | [Tata Memorial Centre – CRS Research Funding Portal (aggregator)](https://tmc.gov.in/crs_web/CRS-Funding) | Curated national & international oncology calls with deadlines | India |
 | 🔒 | [Department of Health Research (DHR)](https://dhr.gov.in/) | Health research schemes, HTA, fellowships (DHR) | India |
 
 ### 🇮🇳 India: Non-government & bilateral
@@ -288,7 +332,7 @@ Links that look like calls, grants or fellowships, scraped from each agency's fu
 | ✅ | [DBT/Wellcome Trust India Alliance](https://www.indiaalliance.org/) | Early / intermediate / senior fellowships, clinical & public-health research | India |
 | ✅ | [Indo-US Science & Technology Forum (IUSSTF)](https://www.iusstf.org/) | US–India joint centres, fellowships, US-India AI initiatives | Bilateral |
 | ✅ | [Indo-German Science & Technology Centre (IGSTC)](https://www.igstc.org/) | 2+2 industry-academia projects, health & AI | Bilateral |
-| 🔒 | [Syngene / industry CSR research grants](https://www.syngeneintl.com/) | Early-career research grants | India |
+| ✅ | [Syngene / industry CSR research grants](https://www.syngeneintl.com/) | Early-career research grants | India |
 
 ### 🌍 International: Government & intergovernmental
 
